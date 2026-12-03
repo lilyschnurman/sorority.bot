@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#6c214f">
+    <title>Delta Chapter | New Member Companion</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Delta Chapter New Member Companion home">
+          <span class="brand-mark" aria-hidden="true">Δ</span>
+          <span class="brand-copy">
+            <span class="brand-name">Delta Chapter</span>
+            <span class="brand-subtitle">New member companion</span>
+          </span>
+        </a>
+        <span class="chapter-label">ALPHA CHI OMEGA</span>
+      </header>
+
+      <section class="notice" aria-label="Resource scope">
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p>
+          Answers are drawn from the searchable resources provided and may be
+          national rather than Delta-specific. For chapter customs, dates, or
+          anything not covered here, check with your new member educator or a
+          chapter officer.
+        </p>
+      </section>
+
+      <section class="chat-card" aria-label="New member chat">
+        <div class="chat-heading">
+          <div class="assistant-avatar" aria-hidden="true">Δ</div>
+          <div>
+            <h1>Hi, I’m here to help.</h1>
+            <p id="resource-status" class="resource-status" role="status">Loading chapter resources…</p>
+          </div>
+          <span class="online-indicator" aria-label="Available"></span>
+        </div>
+
+        <div class="conversation" id="conversation" role="log" aria-live="polite" aria-relevant="additions">
+          <article class="message assistant-message">
+            <div class="message-avatar" aria-hidden="true">Δ</div>
+            <div class="message-content">
+              <p>
+                Ask me about the resources on events, achievements, elections,
+                or Alpha Chi Omega’s statements of position. I’ll show where an
+                answer comes from—and I’ll say so if I can’t find one.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="suggestions" aria-label="Suggested questions">
+          <button type="button" class="suggestion">How do I check in to an event?</button>
+          <button type="button" class="suggestion">How can I find an achievement?</button>
+          <button type="button" class="suggestion">What does AXO say about new member activities?</button>
+        </div>
+
+        <form class="composer" id="chat-form">
+          <label class="sr-only" for="question">Ask a question</label>
+          <textarea
+            id="question"
+            name="question"
+            rows="1"
+            maxlength="500"
+            placeholder="Ask a question about your new member experience…"
+            required
+          ></textarea>
+          <button class="send-button" type="submit" aria-label="Send question">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4.5 12h14M12 5.5l6.5 6.5-6.5 6.5" />
+            </svg>
+          </button>
+        </form>
+        <p class="privacy-note">Your questions stay in this browser; nothing is sent to an AI service.</p>
+      </section>
+
+      <footer class="page-footer">
+        A helpful starting point, not a substitute for guidance from your chapter.
+      </footer>
+    </main>
+  </body>
+</html>
